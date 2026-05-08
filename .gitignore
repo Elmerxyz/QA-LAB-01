@@ -1,0 +1,6 @@
+# Caché compilado de Python
+__pycache__/
+*.pyc
+
+# Caché de las pruebas (pytest)
+.pytest_cache/
